@@ -1,0 +1,35 @@
+body {
+
+    background-color: lightgrey;
+    font-family: Verdana, sans-serif;
+
+}
+
+article,footer {
+
+    background-color:  lightskyblue;
+}
+
+article {
+    padding: 10px;
+}
+main {
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration:none ;
+    color: darkgreen;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-left: 500px;
+    margin-right: 500px;
+    margin-top: 5px;
+}
+
